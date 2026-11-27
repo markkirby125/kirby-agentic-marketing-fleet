@@ -73,6 +73,7 @@ The orchestrator dispatches 6 specialized subagents concurrently via `invoke_sub
   - **Form & Pricing Transparency**: Audit against [`kirby-text-first-cro`](../../kirby-text-first-cro/SKILL.md) §17 (transparent pricing tables vs. gated multi-field forms).
   - **Visual & Journey Friction**: Enforce [`kirby-text-first-cro`](../../kirby-text-first-cro/SKILL.md) §1.5 (hero carousel ban) and §1.6 (4-step linear process bar).
   - **Above-the-Fold Viewport-Match / Visual Semantics Check**: Verify that primary conversion and trust actuators — booking/quote CTA, interactive calculator, clickable `tel:`, price floor, and verified review proof — are visible immediately in the first viewport without scrolling ([`kirby-text-first-cro`](../../kirby-text-first-cro/SKILL.md) §1.9).
+  - **Clarity Behavioral Friction Evidence (Optional)**: When Microsoft Clarity telemetry is available, inspect segmented organic `Rage clicks`, `75%` scroll/attention fold placement, and funnel `"didn't reach step"` recordings per [`kirby-seo-telemetry`](../../kirby-seo-telemetry/SKILL.md) Module 17 (consent & PII masking enforced).
   - **CTA Clarity**: Verify benefit-driven primary CTAs (*"Book Free Consultation"*) vs. passive labels (*"Submit"*).
 
 ### Agent 3: `market-competitive` (Competitive Intelligence Analyst)
