@@ -43,9 +43,9 @@ When executing tasks under this skill, **do not guess**. Review the module index
 ```
 
 1. **Phase 1: Discovery & Pre-Analysis**  
-   - Fetch the target root URL and key secondary paths (`/pricing`, `/services`, `/about`, `/specials`).
+   - Fetch the target root URL and key secondary paths (`/pricing`, `/services`, `/specials`) plus the **6-Page Trust Architecture** (`/how-our-prices-work`, `/about`, `/team`, `/reviews`, `/what-happens-when-you-call`, `/contact`).
    - Classify business model: `SaaS`, `E-Commerce`, `Local Service`, `Creator/Course`, or `Enterprise B2B`.
-   - Map baseline entity claims, brand name, and operating locations.
+   - Map baseline entity claims, brand name, registry records (Companies House/incorporation dates), and operating locations.
 
 2. **Phase 2: Parallel Subagent Fleet Execution**  
    - Dispatch 6 context-isolated subagents simultaneously using native subagent capabilities (`invoke_subagent`).
@@ -79,3 +79,4 @@ When executing tasks under this skill, **do not guess**. Review the module index
 - **Seasonal Directory & Timing Architecture**: For evergreen promotional directories, January archival handoffs, and late-mover crawl acceleration, route to `../../kirby-seo-deployment/SKILL.md` (Module 7 §7.18) and `../../kirby-seo-timing-benchmarks/SKILL.md` (Reference 05 §5.5).
 - **Controlled Experiments & Changelog Governance**: For establishing single-variable A/B split-test isolated changelogs (`seo_changelog.json`) with 90-day evaluation cooldowns and bot log telemetry, route to `../../kirby-seo-telemetry/SKILL.md` (Module 15).
 - **Entity Boundaries & AI Incumbent-Bias Benchmarking**: For Wanted/Unwanted Attribute Boundary Lists, `QDP/QDH/QDS` topical maps, and ChatGPT incumbent-brand bias benchmarking, route to [`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) and [`kirby-decision-engine-optimization`](../../kirby-decision-engine-optimization/SKILL.md) (Module 1).
+- **Canonical `agent-kb` Ground Truth**: Pull live rules via `agent-kb` MCP before auditing — `kb_get("seo.local.service_pages_and_trust")` (6-Page Trust Arch, Claims-vs-Proof, urgent `tel:` + `/how-our-prices-work`), `kb_get("seo.core_updates.dec2026_entity_and_topical_map")` (4-part binary exclusion, Green/Red Scorecard, 3–5x Stochastic Trust Fan-Out, Institutional Lockout, `sole_trader_to_ltd_gap`/`warranty_gt_company_age`), `kb_get("seo.technical.indexation_and_architecture")` (`>=50%` dead-weight throttle, TTFB `<600ms`, GSC indexation ratio `>=90%`/`<=60%`, copy-only rewrite before 301), and `kb_get("seo.onpage.geo_and_ctr")`.

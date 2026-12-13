@@ -64,10 +64,12 @@ When prospects book a discovery call, present a structured 3-phase retainer rath
 
 ---
 
-## 4.3 Client Retention Rules\n\nResidual Credibility triage (defect-recovery note): check `../../kirby-seo-telemetry/SKILL.md` and `../../kirby-off-page-seo/SKILL.md` §18.23 first; do not duplicate (directional, house guardrail).
-1. **Never Report Input Metrics**: Never send clients reports detailing "hours worked" or "tasks completed". Report commercial outcomes: conversion rate increases, Map Pack rank radius expansion, and qualified lead volume.
-2. **Automate the Monthly Re-Audit**: On the 1st of every month, re-run `/market-audit`, compile the delta PDF showing score improvements (e.g., moving from 64/100 to 88/100), and email it as proof of ongoing value.
-3. **Report Synthesis Recommendation Share Across Engine Lag Windows**: For Tier 2/3 retainers, pair monthly re-audits with `3–5×` multi-run + multi-turn fan-out checks tracking **Synthesis Recommendation Share** and attributed conversions, calibrating client expectations to **Google AI Overviews / Gemini (`2–4 weeks`)** vs. **ChatGPT Search / Thinking (`60–120 days`)** ([`kirby-seo-timing-benchmarks`](../../kirby-seo-timing-benchmarks/SKILL.md) Reference 04 §4.8).
+## 4.3 Client Retention Rules
+
+Residual Credibility triage (defect-recovery note): check `../../kirby-seo-telemetry/SKILL.md` and `../../kirby-off-page-seo/SKILL.md` §18.23 first; do not duplicate (directional, house guardrail).
+1. **Never Report Input Metrics**: Never send clients reports detailing "hours worked" or "tasks completed". Report commercial outcomes: conversion rate increases, Map Pack rank radius expansion, and qualified lead volume (paired with page-level call tracking or CRM landing-page attribution).
+2. **Automate the Monthly Re-Audit & Green/Red Scorecard**: On the 1st of every month, re-run `/market-audit`, compile the delta PDF showing score improvements (e.g., moving from 64/100 to 88/100), and deliver the **Monthly Green/Red Entity Scorecard** (clean ChatGPT + Gemini prompt *"What is [Brand] vs [Comp A] and [Comp B] known for?"*, tracking Green wins to reinforce and Red attributes to neutralize).
+3. **Day-30 Positive/Negative AI Prompt Rerun & Synthesis Recommendation Share**: At **Day 30** after deploying trust/transparency pages (`/how-our-prices-work`, `/what-happens-when-you-call`), rerun both positive and negative buyer AI prompts (`"best [service] in [town]"` + `"is [brand] legit / reviews complaints"` via `3–5×` Stochastic Trust Fan-Out) alongside attributed call/CRM conversions, calibrating client expectations to **Google AI Overviews / Gemini (`2–4 weeks`)** vs. **ChatGPT Search / Thinking (`60–120 days`)** ([`kirby-seo-timing-benchmarks`](../../kirby-seo-timing-benchmarks/SKILL.md) Reference 04 §4.8).
 
 ---
 
