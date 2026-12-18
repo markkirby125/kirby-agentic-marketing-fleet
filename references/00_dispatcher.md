@@ -43,7 +43,7 @@ When executing tasks under this skill, **do not guess**. Review the module index
 ```
 
 1. **Phase 1: Discovery & Pre-Analysis**  
-   - Fetch the target root URL and key secondary paths (`/pricing`, `/services`, `/specials`) plus the **6-Page Trust Architecture** (`/how-our-prices-work`, `/about`, `/team`, `/reviews`, `/what-happens-when-you-call`, `/contact`).
+   - Fetch the target root URL and key secondary paths (`/pricing`, `/services`, `/specials`) plus the **3-Page Operational Trust Split** (root `/about`, `/faq`, `/facts` / `/brand-facts` SSOT) and **6-Page Trust Architecture** (`/how-our-prices-work`, `/about`, `/team`, `/reviews`, `/what-happens-when-you-call`, `/contact`).
    - Classify business model: `SaaS`, `E-Commerce`, `Local Service`, `Creator/Course`, or `Enterprise B2B`.
    - Map baseline entity claims, brand name, registry records (Companies House/incorporation dates), and operating locations.
 
